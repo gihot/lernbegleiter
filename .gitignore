@@ -1,0 +1,7 @@
+# Nur die beiden Lernbegleiter-Apps gehören in dieses Repo
+/Claude-Work/
+/bilder-feed.html
+/serve.py
+/.claude/
+.DS_Store
+*.log

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f1419">
+  <title>Lernbegleiter · Meisterprüfung Tischler</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="titel">🪵 Lernbegleiter</div>
+    <div class="untertitel">Meisterprüfung Tischler · Ti–TZ–WO–III–25</div>
+  </header>
+
+  <nav id="nav">
+    <button data-view="heute" class="aktiv">Heute</button>
+    <button data-view="lernen">Lernen</button>
+    <button data-view="fortschritt">Fortschritt</button>
+    <button data-view="zeitplan">Zeitplan</button>
+    <button data-view="karten">Karten</button>
+    <button data-view="nacharbeit">Nacharbeit</button>
+    <button data-view="daten">Daten</button>
+  </nav>
+
+  <main>
+    <section id="view-heute" class="view aktiv"></section>
+    <section id="view-lernen" class="view"></section>
+    <section id="view-fortschritt" class="view"></section>
+    <section id="view-zeitplan" class="view"></section>
+    <section id="view-karten" class="view"></section>
+    <section id="view-nacharbeit" class="view"></section>
+    <section id="view-daten" class="view"></section>
+  </main>
+
+  <footer>Lokal gespeichert im Browser · offline nutzbar · kein Server nötig</footer>
+
+  <script src="data.js"></script>
+  <script src="sr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
