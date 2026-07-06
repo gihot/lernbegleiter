@@ -43,19 +43,8 @@ body {
   display: flex; flex-direction: column; position: relative;
 }
 
-/* ---- Status bar ---- */
-.statusbar { height: 44px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
-.sb-time { font-size: 13px; font-weight: 700; color: var(--dim); }
-.sb-right { display: flex; align-items: center; gap: 6px; }
-.sb-signal { display: flex; gap: 2px; align-items: flex-end; height: 13px; }
-.sb-signal span { width: 3px; background: #4a7040; border-radius: 1px; }
-.sb-5g { font-size: 11px; font-weight: 700; color: var(--dim); }
-.sb-batt { width: 25px; height: 12px; border: 1.5px solid #5a7850; border-radius: 3px; position: relative; }
-.sb-batt i { position: absolute; left: 2px; top: 2px; bottom: 2px; right: 5px; background: var(--green); border-radius: 1px; }
-.sb-batt::after { content:""; position:absolute; right:-4px; top:3px; width:3px; height:5px; background:#5a7850; border-radius:0 2px 2px 0; }
-
 /* ---- Content ---- */
-.content { flex: 1; position: relative; overflow: hidden; }
+.content { flex: 1; position: relative; overflow: hidden; padding-top: 16px; }
 .scroll { padding: 22px 24px 24px; overflow-y: auto; height: 100%; }
 .view { animation: waldFade .35s ease both; }
 
